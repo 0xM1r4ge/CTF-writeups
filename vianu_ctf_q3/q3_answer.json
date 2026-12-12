@@ -1,0 +1,15 @@
+{
+  "building_name": "ЖК Discovery (Elite House), Tokombaeva 15/7 — zigzag glass midrise; brick neighbor in Tokombaeva 15 cluster",
+  "city": "Bishkek, Kyrgyzstan",
+  "lat": 42.80935,
+  "lon": 74.62025,
+  "confidence": 0.82,
+  "flag": "Vianu_CTF{42.80935,74.62025}",
+  "evidence_urls": [
+    "https://re.kg/недвижимость-участки/продам-участок-бишкек-ницц-ауца-5соток-50т$-000000000074438",
+    "https://st-1.akipress.org/st_doska/74/1421074.f.jpg",
+    "https://www.house.kg/jilie-kompleksy/zhk-discovery",
+    "https://2gis.kg/bishkek/firm/70000001048850556",
+    "https://elitehouse.kg/discovery"
+  ]
+}

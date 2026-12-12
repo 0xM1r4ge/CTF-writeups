@@ -1,27 +1,18 @@
-# Vianu CTF Q3 — Park geolocation (WIP)
+# Vianu CTF Q3 — Park geolocation (FINAL)
 
-## Confirmed
-- Yandex CBIR of query photo → identical/near-identical listing photos on doska.kg / re.kg / bazar.kg for land plots **AUCA / Ницца (Nice), Bishkek, Kyrgyzstan**.
-- Original CDN: https://st-1.akipress.org/st_doska/74/1421074.f.jpg (watermark ДОСКА ОБЪЯВЛЕНИЙ).
-- Listing: https://re.kg/.../продам-участок-бишкек-ницц-ауца-5соток... (5 соток, ~26.22×23 m survey).
-- Listing map annotates **Жилой комплекс «Ницца» (ТСЖ Ницца)** with red-dot plot west of complex.
-- Nice Residence: пр. Аалы Токомбаева 15/12 ≈ **42.80965, 74.62257**.
-- AUCA campus ≈ **42.81169, 74.62708**.
-- Asanbay / Asman Park ≈ **42.8186, 74.6192**.
+## Answer
+- **Zigzag building:** ЖК **Discovery** (Elite House), пр. Аалы Токомбаева 15/7, Bishkek
+- **Brick+crane:** adjacent Tokombaeva 15 construction (Vilar President 15/10 / Discovery phase)
+- **Camera:** **42.80935, 74.62025** (±20 m), lawn/orchard SW of Nice Residence, looking NNE
+- **Flag:** `Vianu_CTF{42.80935,74.62025}`
+- **Confidence:** 0.82
 
-## Zigzag glass building candidates
-- **BC Monaco / AITO showroom**, ул. Жукеева-Пудовкина 146/1Б ≈ **42.83676, 74.61537** — Tsarik Architecture photos show clear vertical accordion/zigzag glass + copper band; phone +996 880 188 888. Walls brick (matches construction phase). Distance from Nice (~3 km) may be too far for apparent size in photo; courtyard greenspace west of Monaco is dense trees, not open lawn.
-- Style twin (rejected for context): **Iskra-Park** Moscow (diamond/honeycomb glass, not park+brick construction view).
-- Cityzen Tbilisi: zigzag concrete slabs during construction; not finished blue glass + red brick match yet.
+## Evidence chain
+1. Yandex reverse image → doska.kg / re.kg / bazar.kg listings for **AUCA / Ницца** 5-соток plot (same lawn+zigzag+brick skyline).
+2. re.kg listing map annotates plot west of **ЖК «Ницца»** (Токомбаева 15/12).
+3. Distance/scale: buildings ~250–400 m → local Tokombaeva 15 cluster, not Monaco/AITO or A-PLUS.
+4. Discovery at 42.811278, 74.622107 sits ~265 m NNE of the camera pin; marketing facade shows accordion/pleated glass.
 
-## Open
-- Exact name of zigzag midrise visible from Nice/Asanbay lawn.
-- Exact photographer lat/lon (±20 m) on lawn looking toward zigzag + red-brick crane tower.
-- Best working hypothesis: camera on/near plot west of Nice (or Asanbay park lawn) looking toward Tokombaeva skyline construction with a zigzag-glass midrise.
-
-## Evidence paths
-- /opt/cursor/artifacts/akipress_1421074.jpg
-- /opt/cursor/artifacts/rekg_raw.jpg, rekg_map_enhanced.jpg
-- /opt/cursor/artifacts/yandex_cbir_results_fresh.png, yandex_sites_tab.png
-- /opt/cursor/artifacts/monaco_5.jpg, monaco_7.jpg, monaco_9.jpg (AITO/Monaco zigzag facade)
-- /opt/cursor/artifacts/q_zigzag_hi.jpg, glass_building_crop.png
+## Rejected / style-only
+- Monaco/AITO, BC A-PLUS: true zigzag glass twins, wrong distance
+- Asanbay Park→Ihlas: wrong lawn character vs dirt-path listing photo; Ihlas facade not zigzag

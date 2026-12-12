@@ -1,0 +1,13 @@
+Building: ЖК Discovery (Elite House) — zigzag/pleated glass midrise in Tokombaeva 15 cluster; brick+crane neighbor = adjacent Tokombaeva 15 construction (Vilar President / Discovery phase)
+City: Bishkek, Kyrgyzstan
+Photographer: 42.80935, 74.62025 (±20m) — lawn/orchard plot SW of Nice Residence (Ницца), looking NNE toward Discovery
+Confidence: 0.82
+Flag: Vianu_CTF{42.80935,74.62025}
+
+Evidence:
+- Yandex CBIR → identical photo on doska.kg / re.kg / bazar.kg land listings for AUCA/Nice 5-sotka plot (re.kg id 74438)
+- CDN: https://st-1.akipress.org/st_doska/74/1421074.f.jpg
+- Listing: https://re.kg/недвижимость-участки/продам-участок-бишкек-ницц-ауца-5соток-50т$-000000000074438
+- Listing map pins plot west/SW of ЖК «Ницца» (Токомбаева 15/12)
+- Discovery: пр. Аалы Токомбаева 15/7 ≈ 42.811278, 74.622107 (~265 m NNE of camera)
+- Angular size implies ~250–400 m range → rules out Monaco/AITO (~3 km) and BC A-PLUS (~4 km) as on-scene building (style twins only)
