@@ -1,0 +1,7 @@
+1) Ihlas-Asanbay (view from Asanbay Park), Bishkek
+2) 42.8192, 74.6212
+3) confidence 72
+   - Yandex reverse image hits re.kg/doska land listings tagged Nice/AUCA (listing 74438) with the same glass + red-brick/crane skyline
+   - Multi-angle local photos (challenge vs doska/aki vs re.kg) share white-painted trunks, park lawn, folded/reflective midrise, unfinished brick tower + crane
+   - Geometry fits southern Asanbay Park lawn (~42.8200,74.6209) looking SE toward Ihlas-Asanbay (~42.8158,74.6235) across Tokombaeva
+4) Vianu_CTF{42.8192,74.6212}
